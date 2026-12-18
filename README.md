@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.svg" alt="Nadia Mahak — Full Stack Developer" width="100%"/></p>
+<p align="center"><img src="./banner-stylish.png" alt="Nadia Mahak — Full Stack Developer" width="100%"/></p>
 
 <p align="center"><strong>Full Stack Developer building modern, responsive and user-friendly web applications — and exploring how AI can make them smarter.</strong></p>
 
