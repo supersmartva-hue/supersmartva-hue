@@ -14,6 +14,22 @@ I develop responsive, user-friendly web applications with clean, maintainable co
 
 My long-term goal is to combine Full Stack Development with emerging AI technologies to build practical, intelligent applications.
 
+## Featured Projects
+
+### Niyyah
+An all-in-one Islamic productivity and spiritual companion combining prayer times and Qibla compass, tasks and goals, reminders, habit and Dhikr tracking, and a Quran reading log. Built as a web + mobile PWA because I was tired of switching between five different apps to stay consistent with my prayers and daily routine.
+
+### PassVault
+A secure password manager web app and Chrome extension built with React, TypeScript and Node.js, with AES-256 encryption, password strength checks, categories and favourites, and a built-in password generator.
+
+### AI Recruitment Assistant
+A FastAPI and Claude backend with a React, Vite and TypeScript chat interface that scores a CV from 0 to 100 and explains strengths and gaps.
+
+### ExpenseIQ
+A personal finance tracker for recording and understanding everyday spending.
+
+Portfolio: https://portfolio-seven-flax-61.vercel.app
+
 ## Technical Skills
 
 ### Frontend Technologies
@@ -22,6 +38,7 @@ My long-term goal is to combine Full Stack Development with emerging AI technolo
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
