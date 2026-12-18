@@ -17,15 +17,18 @@ My long-term goal is to combine Full Stack Development with emerging AI technolo
 ## Featured Projects
 
 ### Niyyah
+Repository: https://github.com/supersmartva-hue/Niyyah-app
 An all-in-one Islamic productivity and spiritual companion combining prayer times and Qibla compass, tasks and goals, reminders, habit and Dhikr tracking, and a Quran reading log. Built as a web + mobile PWA because I was tired of switching between five different apps to stay consistent with my prayers and daily routine.
 
 ### PassVault
+Repository: https://github.com/supersmartva-hue/password-manager
 A secure password manager web app and Chrome extension built with React, TypeScript and Node.js, with AES-256 encryption, password strength checks, categories and favourites, and a built-in password generator.
 
 ### AI Recruitment Assistant
 A FastAPI and Claude backend with a React, Vite and TypeScript chat interface that scores a CV from 0 to 100 and explains strengths and gaps.
 
 ### ExpenseIQ
+Repository: https://github.com/supersmartva-hue/expense-tracker
 A personal finance tracker for recording and understanding everyday spending.
 
 Portfolio: https://portfolio-seven-flax-61.vercel.app
